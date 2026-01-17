@@ -1,0 +1,165 @@
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f7f6;
+}
+
+/* Навігація */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 90px;
+    padding: 0 10%;
+    background: white;
+}
+
+.site-logo {
+    height: 45px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    font-weight: 500;
+    color: #333;
+    cursor: pointer;
+}
+
+.nav-links li:hover {
+    color: #2ec4b6;
+}
+
+/* Контейнер */
+.pricing-wrapper {
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 20px;
+}
+
+.hero-section {
+    max-width: 700px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.main-heading {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.description-text {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Сітка карток */
+.pricing-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.plan-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    min-width: 250px;
+    max-width: 280px;
+}
+
+/* Верхня частина картки (біла) */
+.price-header {
+    background: white;
+    border-radius: 12px;
+    width: 85%;
+    height: 150px;
+    margin-bottom: -75px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.plan-name {
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.price {
+    font-size: 2.8rem;
+    font-weight: 800;
+}
+
+.period {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    opacity: 0.7;
+}
+
+/* Нижня частина картки (кольорова) */
+.plan-details {
+    width: 100%;
+    border-radius: 12px;
+    padding: 90px 20px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.features-list {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+    line-height: 2.5;
+    margin-bottom: 25px;
+}
+
+/* Кнопка */
+.cta-button {
+    background: white;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 30px;
+    width: 80%;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Кольорові схеми для кожного тарифу */
+
+/* Free - Фіолетовий */
+.free-tier .price-header, .free-tier .cta-button { color: #6c5ce7; }
+.free-tier .plan-details { background-color: #6c5ce7; }
+
+/* Plus - Бірюзовий */
+.plus-tier .price-header, .plus-tier .cta-button { color: #2ec4b6; }
+.plus-tier .plan-details { background-color: #2ec4b6; }
+
+/* Standard - Синій */
+.standard-tier .price-header, .standard-tier .cta-button { color: #3a86ff; }
+.standard-tier .plan-details { background-color: #3a86ff; }
+
+/* Business - Кораловий */
+.business-tier .price-header, .business-tier .cta-button { color: #ff006e; }
+.business-tier .plan-details { background-color: #ff006e; }
